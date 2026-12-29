@@ -6,11 +6,13 @@
 
 ReeSaber Studio lets you build and edit ReeSabers presets in your browser: stack and nest layers, tune materials, wire up gameplay-reactive drivers, add your own textures, and export a ready-to-use `.json` or `.reesaber` file. No build step, no install, no backend. The whole app is one HTML file.
 
-The ReeSabers in-game Preset Editor only runs on PC, so Studio is also the way to edit presets for **Quest**: plug the headset in, open the presets on it, change them, and push them back over USB.
+The ReeSabers in-game Preset Editor only runs on PC, so Studio is a way to edit presets for **Quest**: plug the headset in, open the presets on it, change them, and push them back over USB.
+
+Reezonate also has an [official ReeSabers editor](https://reesabers.beatleader.com) on the web. On a computer, the **Official editor** button in Studio's top bar opens it.
 
 **New to ReeSabers?** It's a saber mod made by Reezonate and released through BeatLeader. Downloading it needs an active BeatLeader supporter subscription (Patreon or Boosty), and it runs on PC and Quest on specific game versions. See the [BeatLeader wiki install guide](https://beatleader.wiki/en/reesabers/support). Custom Sabers `.saber` files are a different mod and can't be used. The **Guide** button in Studio covers all of this, plus how to get your preset into the game.
 
-![ReeSaber Studio: the layer stack, the curve editor and a swing test in the live 3D preview](docs/screenshot.png)
+![ReeSaber Studio: the layer stack, layer settings and a swing test in the live 3D preview](docs/screenshot.png)
 
 ---
 
@@ -162,10 +164,12 @@ ReeSaber-Studio/
 
 ## More tools
 
-Other free, single-file Beat Saber tools by MSploit:
+Other free Beat Saber tools by MSploit:
 
 - **[Playlist Studio](https://spanky3651.github.io/Playlist-Studio/?utm_source=github&utm_campaign=readme-reesaber-studio)** - Build Beat Saber playlists from BeatLeader and BeatSaver, with your own scores on every map, PP math, and a ready-to-play `.bplist` export.
 - **[HSV Config Generator](https://spanky3651.github.io/HSV-Config-Generator/?utm_source=github&utm_campaign=readme-reesaber-studio)** - A visual editor and live simulator for HitScoreVisualizer configs, with push-to-Quest over USB.
+- **[Flick Saber](https://flicksaber.com/?utm_source=github&utm_campaign=readme-reesaber-studio)** - A two-thumb rhythm game for your phone that plays custom maps from BeatSaver.
+- **[Beat Saber Games](https://beatsabergames.com/?utm_source=github&utm_campaign=readme-reesaber-studio)** - Community Beat Saber games and events.
 
 ## Acknowledgements
 
